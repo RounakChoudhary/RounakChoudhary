@@ -4,7 +4,38 @@
 
 <!--ASCII-START-->
 ```text
-(run `python ascii_avatar.py` to generate your portrait here)
+//]xzUYuCqnXj/tLhbB@a*$%b&$@@@$@@$$$$$@$$$$$$$@@@$$$$B8&%Bh*kpqd
+{]-)Ynj[(x)uJQXLZw*mLmwrXO8$8b$$$$@$@@$$$$$$$$$$$@B%%%8%z~JhdZwL
+])}?Y([}IfOpkapU0wpQYQLxXXL&kQmo%B$@$@#%@@@$$@%&MWMM8#pbi )mCfx|
++j!1(fZJLahLXUqQtU0bqdhdL0YO0Cm0JLa@MdZQ*%%&#hhbaowQwJwx`I}mJxfx
+>Ii+YLC/jQmYLCX_'i[rLLQUZwQccOm0rjvkWQzn0qbwdo#*pbdkWdU]Il-hUrxx
+|-)-Uu}-?xYpbqj]xj}1r|nnjrccCZfzQLZdZZXQkaUvZ&B#hddmv+^l~_}{[|tj
+bQCUUcZkn{)0hWYYXv]^vU/LmJwxu&YuCUnXJYOqdOpmkohd1>[]-[t{]ff({)jn
+mobc0CUZ#Qvk#WZUbwwXQkbOOpkn+JbkapboaUbpamZkmmof;-+!iI;>-]]]Il+)
+WB%Y+i+l(bdJ0*pQJkaOqzU0ZmpZqJrwpmapQJOdU!lr/[|"+>:i[>i}jf}-~i>>
+xjqdQCt)1YmQv0ZwOoMhozUpdZqwZaLtUJJmZqpac  .^>" ;>+)c{--}[}-_i`
+ ljLOwkL-}fxvLwqzw8WJdodhb#8koMbaoQvuu0oB)lI|Z;  ^:;,^'.. '. ,'"
+}xqOLYa#Q{UzvJLdwwMontUh%q*$$@@Mv;    ."]OYill ....``` .`',^.''`
+pCZZpb*$&n1JrxX%WbbqYOOJk88hbOcJ    .<"` tI,  '"^.....  '.  ''.
+#kq0kda%B8M%&M&@o/xaqW*bZ$8zQtzd)jLfxQ[{![` .. ..   .:^
+$B%&8B@@@$BB$$$$h|f~1pOUrv<cJ_hhZfcQz(|fi   :I..`^' .l'.   '^:;;
+O#%B&B&#%%8B%B@%$Mx]ju}`   b{ >Y/1_+)?i}+^,~i>. `"^`I:',l_-]_~?-
+o#bb#8#a8@#o#$$@@#k#atf0O[(%bqdawXj<`'|oqt|1~^ :_i ?LwOc["'^;I~i
+%$$B@BBa*88##mbkhkZmwn[[{a$8W8M#hJt~^^-M%Bhwkwpkp0Lx}1n0n[_rf|cj
+aaM#oWMpahkZZQqbopUunr/(h#dwmdoahdQzCn;M&kwkdhdOJjcYtjbQYUurt)--
+Oboao8MwwaopObakbQvxj(v&&pcUmZdkho*aMJ;8BbvYULOOLUf[QmhLxj)l'`.^
+mooph#*mwb0Owbp0QXnfjJ%%w0}Uwwqh8MbmhviB@Zjwtt1]}]xt1]rC);'`^I~I
+pbahppwZ/l;l~_LhpZUm*8WoY/<Jo&BBpOZwd{[&$Ur#c](nj]j1)v(r[})1vCXv
+~>]+[Xf+..    >Oamauvc}<i<;;~)|Jpddoh1X8@)|p0jQmXcffC*Wm{(1]jnfn
+.  "-):      '':qdX/pZr|Xjl     !]{c0vpBa iruXJwpdZz}]-[n({fXn|c
+.;i,`^nkZUcv/)|ff[/fo&$ZYu+ '..     .+p$Cl1zddbwbbZwwwu1z1<?_-|v
+}_"  (*%MpUXcu/)_(u0zLwJLOxi    .... lmBU~{z#apmcdkbmbm]x+Ill<]{
+$bc]ijf{t/nvzYX{1/jx-rxt1cqY+:      "xwWk~>{c0Q0wOpmdqu]]<->:>+?
+U+nZXccjcmoMawmCUvcZ*d)-nQqhodU)i^`,Y*awp!l)uxuLpbZC(<}?~-[-II!_
+[",>_!<>(Umw|XJwmOmhm{<fCvtnUOdbqmwwZ*W%$d~1uJ0QzLQY>.><+;i<ll<<
+zQLXQJChbLQ)>cYrOowQQ(O8WMhmOqpb*#MMUu8BB$M{-uUmCvXv- <)";?}]<-]
+rnczJZmZZJundu)YvvQq8$B#o*W%BBhnCZu<+IfM8W@a-(ruJcf}[``?<--?[]1(
+tcf1/rvj(rxfUrxUxJMB%%&M*bdh*M1|%okr}l }wa*&djx1<}<;;.  ~/(+}?+_
 ```
 <!--ASCII-END-->
 
