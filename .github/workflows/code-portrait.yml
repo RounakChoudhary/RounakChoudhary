@@ -1,4 +1,4 @@
-name: ASCII Avatar
+name: Code Portrait
 
 on:
   schedule:
@@ -8,14 +8,14 @@ on:
     branches: [main]
     paths:
       - README.md
-      - ascii_avatar.py
-      - .github/workflows/ascii-avatar.yml
+      - code_portrait.py
+      - .github/workflows/code-portrait.yml
 
 permissions:
   contents: write
 
 concurrency:
-  group: ascii-avatar-${{ github.ref }}
+  group: code-portrait-${{ github.ref }}
   cancel-in-progress: false
 
 jobs:
@@ -28,17 +28,17 @@ jobs:
           python-version: "3.12"
       - name: Install Pillow
         run: pip install pillow
-      - name: Generate ASCII portrait into README.md
-        run: python ascii_avatar.py
+      - name: Generate code portrait into assets/portrait.svg
+        run: python code_portrait.py --out assets/portrait.svg
       - name: Commit portrait if it changed
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add README.md
+          git add assets/portrait.svg
           if git diff --cached --quiet; then
-            echo "ASCII portrait unchanged, nothing to commit."
+            echo "Code portrait unchanged, nothing to commit."
             exit 0
           fi
-          git commit -m "chore: update ASCII portrait"
+          git commit -m "chore: update code portrait"
           git pull --rebase origin "${{ github.ref_name }}"
           git push origin HEAD:"${{ github.ref_name }}"
